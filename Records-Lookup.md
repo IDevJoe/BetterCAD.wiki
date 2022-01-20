@@ -26,13 +26,13 @@ DL/UNR - EXP	WL - R	BL - U	PL/P - S
 !! PILOTS LICENSE IS SUSPENDED
 ```
 
-The first line contains the name, race, gender, and data of birth of for the person in question. Breaking down the example, Steven Farmer is an Indian Male (I/M) born on January 8th, 1995.
+The first line contains the name, [race](https://github.com/IDevJoe/BetterCAD/wiki/Records-Lookup#race), [gender](https://github.com/IDevJoe/BetterCAD/wiki/Records-Lookup#race), and data of birth of for the person in question. Breaking down the example, Steven Farmer is an Indian Male (I/M) born on January 8th, 1995.
 
-The second line contains the person's hair color, eye color, height, and weight. In this example, the person has Pink hair, Grey eyes, is 64in tall, and weighs 341lbs.
+The second line contains the person's [hair color](https://github.com/IDevJoe/BetterCAD/wiki/Records-Lookup#hair-color), [eye color](https://github.com/IDevJoe/BetterCAD/wiki/Records-Lookup#eye-color), height, and weight. In this example, the person has Pink hair, Grey eyes, is 64in tall, and weighs 341lbs.
 
 The third line contains the person's address.
 
-The fourth line contains information about the person's licenses. Driver's licenses and Pilot's licenses have several types, denoted with a slash. In this example, the person has an unrestricted driver's license which is expired (DL/UNR - EXP), a revoked weapons license (WL - R), no obtained boating license (BL - U), and a private pilot's license which was suspended (PL/P - S).
+The fourth line contains information about the person's licenses. [Driver's licenses](https://github.com/IDevJoe/BetterCAD/wiki/Records-Lookup#drivers-license-types) and [pilot's licenses](https://github.com/IDevJoe/BetterCAD/wiki/Records-Lookup#pilots-license-types) have several types, denoted with a slash. In this example, the person has an unrestricted driver's license which is expired (DL/UNR - EXP), a revoked weapons license (WL - R), no obtained boating license (BL - U), and a private pilot's license which was suspended (PL/P - S). ([See License Statuses](https://github.com/IDevJoe/BetterCAD/wiki/Records-Lookup#universal-license-statuses))
 
 All additional lines which begin with `!!` are alerts pertaining to the person's license.
 
